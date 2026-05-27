@@ -1,0 +1,17 @@
+<%- include("partials/header.ejs") %>
+
+        <div class="blog-content hero mb-0 py-5 px-5">
+            <h1 class="caligraphic py-5 px-4">Take a look at our latest posts</h1>
+            <ul class="read-blog">
+                <% arrayOfBlogs.reverse().forEach((blog) => { %>
+                <li class="pb-4">
+                    <h2><%= blog.title %></h2>
+                    <h4 class="dark-font">Written By: <%= blog.author %></h4>
+                    <p class="dark-font"><%= blog.date %></p>
+                    <p><%= blog.text %></p>
+                </li>
+                <% }) %>
+            </ul>
+        </div> 
+
+<%- include("partials/footer.ejs") %>

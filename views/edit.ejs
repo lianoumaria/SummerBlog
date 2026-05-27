@@ -1,0 +1,25 @@
+<%- include("partials/header.ejs") %>
+        
+        <div class="blog-content hero create mb-0 py-5 px-5">
+            <% if (locals.edited) { %> 
+                <h1 class="caligraphic py-5 px-4">Your Post has been updated!</h1>
+            <% } else { %>
+                <% if (postList.length!==0) { %> 
+                    <h1 class="caligraphic py-5 px-4">Here are your posts:</h1>
+                        <% postList.forEach(postElement => { %>
+                            <form class="edit px-4" action="/edit/<%= postElement.id %>" method="POST">
+                                <label for="story">Change the title</label>
+                                <textarea id="title" name="title" rows="1" cols="50"><%= postElement.title %></textarea>
+                                <label for="story">Update your blog:</label>
+                                <textarea id="story" name="story"rows="10" cols="50"><%= postElement.text %></textarea>
+                                <input type="submit" value="OK">  
+                            </form>
+                        <% }) %>
+                <% } else { %>
+                <h1 class="caligraphic py-5 px-4">You don't own any posts 😢</h1>
+                <% } %>
+            <% } %>
+        </div>
+        
+
+<%- include("partials/footer.ejs") %>

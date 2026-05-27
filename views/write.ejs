@@ -1,0 +1,20 @@
+<%- include("partials/header.ejs") %>
+        
+        <div class="blog-content hero create mb-0 py-5 px-5">
+            <% if (locals.added) { %> 
+                <h1 class="caligraphic py-5 px-4">Your Post is ready!</h1>
+            <% } else { %> 
+                <h1 class="caligraphic py-5 px-4">Let's create a new Post!</h1>
+                <form class="create px-4" action="/add" method="POST">
+                    <label for="story">Create a title:</label>
+                    <textarea id="title" name="title" rows="1" cols="50"></textarea>
+                    <label for="story">Write your blog:</label>
+                    <textarea id="story" name="story" rows="10" cols="50"></textarea>
+                    <input type="submit" value="OK">
+                </form>
+                
+            <% } %>
+        </div>
+        
+
+<%- include("partials/footer.ejs") %>

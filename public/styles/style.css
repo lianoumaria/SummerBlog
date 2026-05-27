@@ -1,0 +1,92 @@
+body {
+    height: 100vh;
+}
+
+.login-moto {
+    font-size: 2rem;
+    color: #c1aeab;
+    margin: 0px 100px 50px 100px;
+}
+
+.login-input{
+    background-color: #ACBAC4;
+}
+
+
+.dark-back {
+    background-color: #3E5879;
+}
+
+.light-font {
+    color: #c1aeab;
+}
+
+.dark-font {
+    color: #3E5879;
+}
+
+.hero {
+    background-color: #ACBAC4;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.oia-img {
+    border-radius: 50%;
+    height: 300px;
+    width: 300px;
+}
+
+.hero-banner {
+    text-align: center;
+    width: 70%;
+    font-weight: 600;
+    color: #3E5879;
+}
+
+.caligraphic {
+    font-family: "Playwrite GB S", cursive;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.footer {
+    display: flex;  
+    margin-bottom: 0px;
+}
+
+.login{
+    height: 100vh;
+    padding: 100px 100px 100px 100px;
+    background-color: #3E5879;
+    text-align: center;
+}
+
+.read-blog {
+    list-style: none;
+}
+
+.create {
+    min-height: 100vh;
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+.edit {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
